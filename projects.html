@@ -4,26 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects · Albert Zorzolan</title>
-  <meta name="description" content="Projects by Albert Zorzolan: Mendr, Kinwise, TrialCave, a Kaggle EEG entry and undergraduate research.">
-  <meta name="theme-color" content="#0f1b2d">
+  <meta name="description" content="Projects by Albert Zorzolan: Mendr, undergraduate research, Kinwise, Lookout, TrialCave, a Kaggle EEG entry and Notes Search.">
+  <meta name="theme-color" content="#f3f8f8">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects · Albert Zorzolan">
-  <meta property="og:description" content="Projects by Albert Zorzolan: Mendr, Kinwise, TrialCave, a Kaggle EEG entry and undergraduate research.">
+  <meta property="og:description" content="Projects by Albert Zorzolan: Mendr, undergraduate research, Kinwise, Lookout, TrialCave, a Kaggle EEG entry and Notes Search.">
   <meta property="og:url" content="https://albertzorzolan.github.io/projects.html">
   <meta property="og:image" content="https://albertzorzolan.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Albert Zorzolan, Babson '30, Boston">
+  <meta property="og:image:alt" content="Albert Zorzolan, Babson ’30, Boston">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://albertzorzolan.github.io/projects.html">
-  <link rel="icon" href="favicon.svg?v=az2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=az3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css?v=net2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Rethink+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css?v=lab7">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
   <header class="bar">
     <div class="wrap">
       <a class="name" href="index.html">Albert Zorzolan</a>
@@ -35,93 +37,182 @@
     </div>
   </header>
 
-  <main id="main">
+    <main id="main">
     <div class="wrap page-head">
-      <h1>Projects</h1>
-      <p>Apps, hackathons and research</p>
+      <h1 data-split>Projects</h1>
+      <p data-reveal style="--i: 2">Apps, hackathons and research</p>
     </div>
-    <div class="wrap page-body">
-        <div class="cards">
-          <article class="card" id="p-mendr" style="--c: var(--projects)">
-            <div class="shot"><img src="img/mendr.png" width="800" height="285" loading="lazy" alt="Six App Store screenshots of Mendr: home screen with a Morning Snapshot of 95, the sleep check-in, a crew of four friends, the how-are-you-feeling question, the daily care plan, and 14-day insights."></div>
-            <div class="card-body">
-              <p class="kicker">iOS app · Live on the App Store</p>
-              <h2>Mendr</h2>
-              <p>Mendr: Better Mornings is an iPhone app for sleep and energy. Each morning you answer a one-minute check-in about sleep, food, water, movement and how you feel, and Mendr sums it up as a Morning Snapshot from 0 to 100. You can start an invite-only crew of up to eight friends who check in together, and see trends from your own records. Optional accounts add friends and two-week seasons.</p>
-              <ul>
-                <li>Designed and shipped a social iOS wellness platform with friend graphs, group crews and ranked leaderboards.</li>
-                <li>Integrated HealthKit, WHOOP and Oura APIs for autofill, with per-category source priority to deduplicate data.</li>
-                <li>Embedded AI coaching and NLP input via an on-device LLM with server fallback; Supabase auth and cloud sync.</li>
-              </ul>
-              <p class="stack">Swift · SwiftUI · Supabase · HealthKit</p>
-              <div class="links"><a href="https://apps.apple.com/app/id6799245609">View on the App Store</a></div>
-            </div>
-          </article>
+    <div class="wrap proj-layout">
+      <nav class="toc" aria-label="Projects on this page">
+        <ol>
+          <li><a href="#p-mendr">Mendr</a></li>
+          <li><a href="#p-research">Research</a></li>
+          <li><a href="#p-kinwise">Kinwise</a></li>
+          <li><a href="#p-lookout">Lookout</a></li>
+          <li><a href="#p-trialcave">TrialCave</a></li>
+          <li><a href="#p-eeg">EEG decoding</a></li>
+          <li><a href="#p-notes">Notes Search</a></li>
+        </ol>
+      </nav>
+      <div class="cards">
+        <article class="card" id="p-mendr">
+          <figure class="shot" data-clip><img src="img/mendr.png" width="800" height="285" fetchpriority="high" alt="Six App Store screenshots of Mendr: home screen with a Morning Snapshot of 95, the sleep check-in, a crew of four friends, the how-are-you-feeling question, the daily care plan, and 14-day insights."></figure>
+          <div>
+            <h2>Mendr</h2>
+            <p class="sum">An iPhone app for sleep and energy, with friends.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>June 2026 to now</dd></div>
+              <div class="rule-draw"><dt>What</dt><dd>iOS app</dd></div>
+              <div class="rule-draw"><dt>Status</dt><dd>Live on the App Store</dd></div>
+              <div class="rule-draw"><dt>Built with</dt><dd>Swift, SwiftUI, Supabase, HealthKit</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>Mendr: Better Mornings is an iPhone app for sleep and energy. Each morning you answer a one-minute check-in about sleep, food, water, movement and how you feel, and Mendr sums it up as a Morning Snapshot from 0 to 100. You can start an invite-only crew of up to eight friends who check in together, and see trends from your own records. Optional accounts add friends and two-week seasons.</p>
+            <ul>
+              <li>Designed and shipped a social iOS wellness platform with friend graphs, group crews and ranked leaderboards.</li>
+              <li>Integrated HealthKit, WHOOP and Oura APIs for autofill, with per-category source priority to deduplicate data.</li>
+              <li>Embedded AI coaching and NLP input via an on-device LLM with server fallback; Supabase auth and cloud sync.</li>
+            </ul>
+            <div class="links"><a class="line-link" href="https://apps.apple.com/app/id6799245609">View on the App Store</a></div>
+          </div>
+        </article>
 
-          <article class="card" id="p-kinwise" style="--c: var(--projects)">
-            <div class="shot"><img src="img/kinwise.png" width="800" height="475" loading="lazy" alt="Kinwise demo home page: 'Notice what changes after a medicine change, and bring a clear question to the visit', with buttons for a guided tour, a patient view and a caregiver view."></div>
-            <div class="card-body">
-              <p class="kicker">Top 100 of 486 · UnivaBio 2026</p>
-              <h2>Kinwise</h2>
-              <p>A browser app for families caring for an older parent on many medicines. The parent checks in daily in their own words, Kinwise lines those check-ins up with medicine changes and cited geriatric prescribing criteria, and the family gets one reviewed page of questions to bring to the doctor or pharmacist. It runs entirely in the browser, with no server or sign-up.</p>
-              <ul>
-                <li>Co-built it with Neil Shah for the UnivaBio hackathon (theme: AI for Human Health), using AI coding tools.</li>
-                <li>A rule-based review engine checks medications against a 427-drug geriatric knowledge base; an on-device LLM only rewords findings the engine has verified.</li>
-                <li>Symptom extraction from diary entries scored F1 0.94 on 70 held-out synthetic stories; clinician briefs export as HL7 FHIR.</li>
-              </ul>
-              <p class="note">A working prototype on fictional data, not yet tested with real patients, caregivers or clinicians.</p>
-              <p class="stack">React · TypeScript · Python</p>
-              <div class="links"><a href="https://albertzorzolan.github.io/UnivaBioBabson/">Live demo</a><a href="https://github.com/albertzorzolan/UnivaBioBabson">Code</a></div>
-            </div>
-          </article>
+        <article class="card" id="p-research">
+          <div>
+            <h2>Undergraduate research</h2>
+            <p class="sum">How small transformers switch between in-context and in-weight learning.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Sept. 2026 to now</dd></div>
+              <div class="rule-draw"><dt>What</dt><dd>Neuroscience and ML</dd></div>
+              <div class="rule-draw"><dt>Status</dt><dd>Early stage</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>Undergraduate research at Babson. In progress since September 2026.</p>
+            <ul>
+              <li>Investigating how the coherence length of a training stream, with total tokens and class statistics held fixed, shifts small transformers between in-context and in-weight learning, using mechanistic readouts of attention heads.</li>
+              <li>Aiming to project results onto the working-memory versus long-term-memory trade-off in human learning, where in-context learning mirrors fast, flexible working memory and in-weight learning mirrors durable synaptic change.</li>
+            </ul>
+            <p>Abstracts submitted to two undergraduate research conferences, NCRC 2027 and NCUR 2027.</p>
+          </div>
+        </article>
 
-          <article class="card" id="p-trialcave" style="--c: var(--projects)">
-            <div class="shot"><img src="img/trialcave.jpg" width="800" height="475" loading="lazy" alt="TrialCave home page: Find a clinical trial that fits you, next to a dot map of Massachusetts marking cities with recruiting study sites."></div>
-            <div class="card-body">
-              <p class="kicker">Hackachusetts 2026 · Healthcare track</p>
-              <h2>TrialCave</h2>
-              <p>TrialCave matches patients to clinical trials using their own health records, and lets them get paid for donating data without it ever being sold. A team entry, built with Kiro. The live demo runs on synthetic patient data.</p>
-              <div class="links"><a href="https://trialcave.vercel.app">Live demo</a><a href="https://github.com/NeilShah2026/TrialCave">Code</a></div>
-            </div>
-          </article>
+        <article class="card" id="p-kinwise">
+          <figure class="shot" data-clip><img src="img/kinwise.png" width="800" height="475" loading="lazy" alt="Kinwise demo home page: 'Notice what changes after a medicine change, and bring a clear question to the visit', with buttons for a guided tour, a patient view and a caregiver view."></figure>
+          <div>
+            <h2>Kinwise</h2>
+            <p class="sum">Daily check-ins for families caring for a parent on many medicines.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Oct. 2026</dd></div>
+              <div class="rule-draw"><dt>Event</dt><dd>UnivaBio 2026</dd></div>
+              <div class="rule-draw"><dt>Result</dt><dd>Top 100 of 486</dd></div>
+              <div class="rule-draw"><dt>Built with</dt><dd>React, TypeScript, Python</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>A browser app for families caring for an older parent on many medicines. The parent checks in daily in their own words, Kinwise lines those check-ins up with medicine changes and cited geriatric prescribing criteria, and the family gets one reviewed page of questions to bring to the doctor or pharmacist. It runs entirely in the browser, with no server or sign-up.</p>
+            <ul>
+              <li>Co-built it with Neil Shah for the UnivaBio hackathon (theme: AI for Human Health), using AI coding tools.</li>
+              <li>A rule-based review engine checks medications against a 427-drug geriatric knowledge base; an on-device LLM only rewords findings the engine has verified.</li>
+              <li>Symptom extraction from diary entries scored F1 0.94 on 70 held-out synthetic stories; clinician briefs export as HL7 FHIR.</li>
+            </ul>
+            <p class="note">A working prototype on fictional data, not yet tested with real patients, caregivers or clinicians.</p>
+            <div class="links"><a class="line-link" href="https://albertzorzolan.github.io/UnivaBioBabson/">Live demo</a><a class="line-link" href="https://github.com/albertzorzolan/UnivaBioBabson">Code</a></div>
+          </div>
+        </article>
 
-          <article class="card" id="p-eeg" style="--c: var(--projects)">
-            <div class="shot text">Decoding imagined movement from an 8-channel EEG headset</div>
-            <div class="card-body">
-              <p class="kicker">Kaggle · In progress</p>
-              <h2>Motor-imagery EEG decoding</h2>
-              <p>An entry in a Kaggle competition on decoding imagined movement from a low-cost 8-channel EEG headset, aimed at rehabilitation. The models have to work on people they were never trained on.</p>
-              <p>I used an AI coding agent to build the pipeline: an ensemble of xDAWN spatial filtering and Riemannian tangent-space classifiers, re-centered per recording. Along the way a cue-timing data leak was found and excluded.</p>
-              <p class="note">The competition runs until February 2027. The code stays private until it ends.</p>
-              <p class="stack">Python · pyRiemann · scikit-learn · PyTorch</p>
-            </div>
-          </article>
+        <article class="card" id="p-lookout">
+          <div>
+            <h2>Lookout</h2>
+            <p class="sum">A photo hunt for MBTA riders.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Nov. 2026</dd></div>
+              <div class="rule-draw"><dt>Event</dt><dd>BostonHacks 2026</dd></div>
+              <div class="rule-draw"><dt>Track</dt><dd>Transit Gamification</dd></div>
+              <div class="rule-draw"><dt>Built with</dt><dd>JavaScript, Node, MongoDB</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>A phone game for MBTA riders. Riders photograph small things in stations (a sticker, a tile, a mark on a bench). Other riders get the photo and a timer and have to find the real thing. You find it, take a photo to prove it and score points, then hide the next one.</p>
+            <p>A three-person team entry, built during the hackathon.</p>
+            <div class="links"><a class="line-link" href="https://github.com/albertzorzolan/BostonHacksTransitGamification">Code</a></div>
+          </div>
+        </article>
 
-          <article class="card wide" id="p-research" style="--c: var(--projects)">
-            <div class="card-body">
-              <p class="kicker">Neuroscience + ML · Early stage</p>
-              <h2>Undergraduate research</h2>
-              <p>Undergraduate research at Babson, advised by Prof. Vicky Zhu. In progress since September 2026.</p>
-              <ul>
-                <li>Investigating how the coherence length of a training stream, with total tokens and class statistics held fixed, shifts small transformers between in-context and in-weight learning, using mechanistic readouts of attention heads.</li>
-                <li>Aiming to project results onto the working-memory versus long-term-memory trade-off in human learning, where in-context learning mirrors fast, flexible working memory and in-weight learning mirrors durable synaptic change.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      
+        <article class="card" id="p-trialcave">
+          <figure class="shot" data-clip><img src="img/trialcave.jpg" width="800" height="475" loading="lazy" alt="TrialCave home page: Find a clinical trial that fits you, next to a dot map of Massachusetts marking cities with recruiting study sites."></figure>
+          <div>
+            <h2>TrialCave</h2>
+            <p class="sum">Matching patients to clinical trials from their own health records.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Oct. 2026</dd></div>
+              <div class="rule-draw"><dt>Event</dt><dd>Hackachusetts 2026</dd></div>
+              <div class="rule-draw"><dt>Track</dt><dd>Healthcare</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>TrialCave matches patients to clinical trials using their own health records, and lets them get paid for donating data without it ever being sold. A team entry, built with Kiro. The live demo runs on synthetic patient data.</p>
+            <div class="links"><a class="line-link" href="https://trialcave.vercel.app">Live demo</a><a class="line-link" href="https://github.com/NeilShah2026/TrialCave">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card" id="p-eeg">
+          <div>
+            <h2>Motor-imagery EEG decoding</h2>
+            <p class="sum">Decoding imagined movement from a low-cost EEG headset, for rehabilitation.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Oct. 2026 to Feb. 2027</dd></div>
+              <div class="rule-draw"><dt>Where</dt><dd>Kaggle</dd></div>
+              <div class="rule-draw"><dt>Status</dt><dd>In progress</dd></div>
+              <div class="rule-draw"><dt>Built with</dt><dd>Python, pyRiemann, scikit-learn, PyTorch</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>An entry in a Kaggle competition on decoding imagined movement from a low-cost 8-channel EEG headset, aimed at rehabilitation. The models have to work on people they were never trained on.</p>
+            <p>I used an AI coding agent to build the pipeline: an ensemble of xDAWN spatial filtering and Riemannian tangent-space classifiers, re-centered per recording. Along the way a cue-timing data leak was found and excluded.</p>
+            <p class="note">The competition runs until February 2027. The code stays private until it ends.</p>
+          </div>
+        </article>
+
+        <article class="card" id="p-notes">
+          <div>
+            <h2>Notes Search</h2>
+            <p class="sum">Searching class notes by meaning instead of exact words.</p>
+            <dl class="facts">
+              <div class="rule-draw"><dt>When</dt><dd>Dec. 2026</dd></div>
+              <div class="rule-draw"><dt>What</dt><dd>CS50x final project</dd></div>
+              <div class="rule-draw"><dt>Status</dt><dd>Finished</dd></div>
+              <div class="rule-draw"><dt>Built with</dt><dd>Python, Streamlit, sentence-transformers, NumPy</dd></div>
+            </dl>
+          </div>
+          <div class="card-body">
+            <p>Notes Search is a web app that searches my class notes by meaning instead of by exact words. It shows the five paragraphs closest in meaning to a question. If you tick a checkbox, Anthropic’s Claude also writes a short answer from those paragraphs with citations.</p>
+            <p>Claude wrote the specs and tutored me with hints, not answers. I wrote the code.</p>
+            <p class="note">The code is private.</p>
+          </div>
+        </article>
+      </div>
     </div>
   </main>
 
+
   <footer class="foot">
     <div class="wrap">
-      <p>© 2026 Albert Zorzolan</p>
-      <div class="actions">
-        <a class="btn" href="mailto:azorzolan1@babson.edu">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a>
-        <a class="btn" href="https://github.com/albertzorzolan">GitHub</a>
-      </div>
+      <p class="mark">Albert Zorzolan</p>
+      <ul aria-label="Pages">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="creative.html">Creative</a></li>
+      </ul>
+      <ul aria-label="Contact">
+        <li><a href="mailto:azorzolan1@babson.edu">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a></li>
+        <li><a href="https://github.com/albertzorzolan">GitHub</a></li>
+      </ul>
+      <p class="legal">© 2026 Albert Zorzolan</p>
     </div>
   </footer>
+  <script src="site.js?v=lab7"></script>
 </body>
 </html>

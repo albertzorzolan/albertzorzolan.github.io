@@ -4,26 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Albert Zorzolan</title>
-  <meta name="description" content="Albert Zorzolan, Babson '30. Projects: Mendr (iOS app), Kinwise (UnivaBio hackathon), a Kaggle EEG entry and early neuroscience research.">
-  <meta name="theme-color" content="#0f1b2d">
+  <meta name="description" content="Albert Zorzolan, a freshman at Babson College from Bucharest, Romania. Projects include Mendr, an iPhone app on the App Store, and research on how transformers learn compared to humans.">
+  <meta name="theme-color" content="#f3f8f8">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Albert Zorzolan">
-  <meta property="og:description" content="Albert Zorzolan, Babson '30. Projects: Mendr (iOS app), Kinwise (UnivaBio hackathon), a Kaggle EEG entry and early neuroscience research.">
+  <meta property="og:description" content="Albert Zorzolan, a freshman at Babson College from Bucharest, Romania. Projects include Mendr, an iPhone app on the App Store, and research on how transformers learn compared to humans.">
   <meta property="og:url" content="https://albertzorzolan.github.io/">
   <meta property="og:image" content="https://albertzorzolan.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Albert Zorzolan, Babson '30, Boston">
+  <meta property="og:image:alt" content="Albert Zorzolan, Babson ’30, Boston">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://albertzorzolan.github.io/">
-  <link rel="icon" href="favicon.svg?v=az2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=az3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css?v=net2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Rethink+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css?v=lab7">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
   <header class="bar">
     <div class="wrap">
       <a class="name" href="index.html" aria-current="page">Albert Zorzolan</a>
@@ -36,38 +38,154 @@
   </header>
 
   <main id="main">
-    <div class="wrap intro">
-      <div>
-        <h1>Albert Zorzolan</h1>
-        <p class="lede">I'm a first-year at Babson, from Bucharest. I'm interested in computational neuroscience, artificial intelligence, and extreme sports.</p>
-        <p class="lede">Right now I'm building Mendr and doing research with Prof. Vicky Zhu on how small transformers learn.</p>
-        <ul class="now">
-          <li><span>Building</span><a href="projects.html#p-mendr">Mendr, an iPhone app live on the App Store</a></li>
-          <li><span>Research</span><a href="projects.html#p-research">How small transformers learn, with Prof. Vicky Zhu</a></li>
-          <li><span>Studying</span><a href="experience.html#x-babson">BS Business Administration, Babson '30</a></li>
-        </ul>
-        <div class="actions">
+    <section class="wrap hero" aria-labelledby="hero-h">
+      <figure class="hero-map" data-loop>
+        <figcaption>
+          <span class="legend" role="group" aria-label="Show only"><button type="button" class="lg" data-cat-filter="projects" aria-pressed="false"><i style="--c: var(--color-field)"></i>Projects</button><button type="button" class="lg" data-cat-filter="experience" aria-pressed="false"><i style="--c: var(--color-signal)"></i>Experience</button><button type="button" class="lg" data-cat-filter="creative" aria-pressed="false"><i style="--c: var(--color-accent)"></i>Creative</button></span>
+          <button class="pause" type="button" data-loop-toggle>Pause</button>
+        </figcaption>
+        <svg class="map" id="map" role="group" aria-label="Network map of how my projects and experience connect. Each named dot is a link."></svg>
+        <div class="map-tip" aria-hidden="true"><b></b><span></span><small></small></div>
+      </figure>
+      <div class="hero-text">
+        <h1 id="hero-h" data-split>Albert Zorzolan</h1>
+        <div class="hero-foot">
+          <p class="lede" data-reveal style="--i: 3">Freshman @ Babson College, from Bucharest, Romania. I’m interested in computational neuroscience, artificial intelligence, mathematics, and extreme sports.</p>
+          <div class="actions" data-reveal style="--i: 5">
+            <a class="btn" href="mailto:azorzolan1@babson.edu">Email</a>
+            <a class="btn" href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a>
+            <a class="btn" href="https://github.com/albertzorzolan">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap statement" aria-label="What I'm doing now">
+      <p class="big scrub" data-scrub>Currently building Mendr and conducting research on how transformers learn compared to humans.</p>
+      <dl class="now">
+        <div class="rule-draw" data-reveal><dt>Building</dt><dd><a href="projects.html#p-mendr">Mendr, an iPhone app live on the App Store</a></dd></div>
+        <div class="rule-draw" data-reveal style="--i: 1"><dt>Research</dt><dd><a href="projects.html#p-research">How transformers learn</a></dd></div>
+        <div class="rule-draw" data-reveal style="--i: 2"><dt>Studying</dt><dd><a href="experience.html#x-babson">BS Business Administration, Babson ’30</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap work" aria-labelledby="work-h">
+      <div class="sec-head">
+        <h2 id="work-h" data-split>Apps, hackathons and research</h2>
+        <a class="line-link" href="projects.html">All projects</a>
+      </div>
+      <div class="index-wrap">
+        <div>
+          <div class="index-head rule-draw" aria-hidden="true"><span>Project</span><span>What it is</span><span>Where</span><span>When</span><span>Status</span></div>
+          <ol class="index">
+            <li class="rule-draw"><a href="projects.html#p-mendr" data-img="img/mendr.png"><span class="t">Mendr</span><span class="d">An iPhone app aimed at making wellness more social</span><span class="w">iOS app</span><span class="when">Since June 2026</span><span class="s"><em class="chip live">Live on the App Store</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-research"><span class="t">Research</span><span class="d">How transformers learn</span><span class="w">Babson College</span><span class="when">Since Sept. 2026</span><span class="s"><em class="chip">Abstracts submitted</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-kinwise" data-img="img/kinwise.png"><span class="t">Kinwise</span><span class="d">Software making symptom monitoring for medicine-dependent patients easier</span><span class="w">UnivaBio 2026</span><span class="when">Oct. 2026</span><span class="s"><em class="chip result">Top 100 of 486</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-lookout"><span class="t">Lookout</span><span class="d">Scavenger hunts for MBTA riders</span><span class="w">BostonHacks 2026</span><span class="when">Nov. 2026</span><span class="s"><em class="chip">Team entry</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-trialcave" data-img="img/trialcave.jpg"><span class="t">TrialCave</span><span class="d">Improving accessibility of clinical research for potential patients</span><span class="w">Hackachusetts 2026</span><span class="when">Oct. 2026</span><span class="s"><em class="chip">Team entry</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-eeg"><span class="t">EEG decoding</span><span class="d">Decoding imagined movement for rehabilitation</span><span class="w">Kaggle</span><span class="when">Since Oct. 2026</span><span class="s"><em class="chip">In progress</em></span></a></li>
+            <li class="rule-draw"><a href="projects.html#p-notes"><span class="t">Notes Search</span><span class="d">Searching class notes by meaning instead of exact words using RAG</span><span class="w">CS50x final project</span><span class="when">Dec. 2026</span><span class="s"><em class="chip">Finished</em></span></a></li>
+          </ol>
+        </div>
+        <figure class="preview" aria-hidden="true">
+          <div class="pv-box"><img class="on" src="img/mendr.png" width="800" height="285" loading="lazy" alt=""></div>
+          <figcaption class="pv-cap">Mendr</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="field expand" aria-labelledby="exp-h">
+      <div class="wrap exp">
+        <div class="sec-head">
+          <h2 id="exp-h" data-split>Work, clubs and education</h2>
+          <a class="line-link" href="experience.html">All experience</a>
+        </div>
+        <div data-tabs>
+          <div class="tablist" role="tablist" aria-label="Experience">
+            <span class="tab-ink" aria-hidden="true"></span>
+            <button type="button" role="tab" id="tab-work" aria-controls="panel-work" aria-selected="true">Work and research</button>
+            <button type="button" role="tab" id="tab-clubs" aria-controls="panel-clubs" aria-selected="false" tabindex="-1">Clubs</button>
+            <button type="button" role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="false" tabindex="-1">Education</button>
+          </div>
+          <div class="panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work">
+            <h3 class="group">Work and research</h3>
+            <ul class="xrows">
+              <li class="xrow" style="--i: 0"><span class="r">Undergraduate Researcher</span><span class="o">Babson College</span><span class="w">Sept. 2026 to now</span></li>
+              <li class="xrow" style="--i: 1"><span class="r">Founder, Developer</span><span class="o">Mendr</span><span class="w">June 2026 to now</span></li>
+              <li class="xrow" style="--i: 2"><span class="r">Robotic Process Automation Intern</span><span class="o">Ernst & Young</span><span class="w">July 2025</span></li>
+            </ul>
+          </div>
+          <div class="panel" id="panel-clubs" role="tabpanel" aria-labelledby="tab-clubs">
+            <h3 class="group">Clubs</h3>
+            <ul class="xrows">
+              <li class="xrow" style="--i: 0"><span class="r">President</span><span class="o">Babson Biotech and Healthcare Club</span><span class="w">Sept. 2026 to now</span></li>
+              <li class="xrow" style="--i: 1"><span class="r">Equity Research Analyst, NVIDIA</span><span class="o">Babson Analyst Initiative<small>Our NVIDIA pitch placed 2nd</small></span><span class="w">Sept. 2026 to now</span></li>
+            </ul>
+          </div>
+          <div class="panel" id="panel-edu" role="tabpanel" aria-labelledby="tab-edu">
+            <h3 class="group">Education</h3>
+            <ul class="xrows">
+              <li class="xrow" style="--i: 0"><span class="r">BS Business Administration</span><span class="o">Babson College<small>Wellesley, MA</small></span><span class="w">2026 to 2030</span></li>
+              <li class="xrow" style="--i: 1"><span class="r">CS50x, Introduction to Computer Science</span><span class="o">Harvard, online</span><span class="w">Finished Dec. 2026</span></li>
+              <li class="xrow" style="--i: 2"><span class="r">IB Diploma, 42/45</span><span class="o">American International School of Bucharest</span><span class="w">2022 to 2026</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="made" aria-labelledby="made-h">
+      <div class="wrap sec-head">
+        <h2 id="made-h" data-split>Personal Builds</h2>
+        <div class="rail-ctrl">
+          <button type="button" data-rail="-1" aria-label="Previous photos"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+          <button type="button" data-rail="1" aria-label="Next photos"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Personal builds, scrolls sideways. Drag or use the arrow buttons.">
+        <a href="creative.html#c-print" data-reveal style="--i: 0"><span class="ph"><img src="img/creative/print.jpg" width="750" height="1000" loading="lazy" alt="Large white sheet covered in green prints of Romanian 1-leu and 100-lei banknotes, crossed by a wavy black line."></span><span class="cap"><b>Banknote print</b><span>March 2024</span></span></a>
+        <a href="creative.html#c-planter" data-reveal style="--i: 1"><span class="ph"><img src="img/creative/box-painted.jpg" width="750" height="1000" loading="lazy" alt="Wooden planter box painted in blue and white vertical stripes."></span><span class="cap"><b>Wooden Planter Pot</b><span>May 2022</span></span></a>
+        <a href="creative.html#c-pc1" data-reveal style="--i: 2"><span class="ph"><img src="img/creative/pc-build.jpg" width="750" height="1000" loading="lazy" alt="Hands fitting a graphics card into an open PC case next to a tower cooler."></span><span class="cap"><b>First PC build</b><span>April 2023</span></span></a>
+        <a href="creative.html#c-pc2" data-reveal style="--i: 3"><span class="ph"><img src="img/creative/pc2-done.jpg" width="750" height="1000" loading="lazy" alt="Finished PC behind a glass side panel, with a tower cooler above the graphics card."></span><span class="cap"><b>Second PC build</b><span>May 2023</span></span></a>
+        <a href="creative.html#c-pc2" data-reveal style="--i: 4"><span class="ph"><img src="img/creative/pc2-parts.jpg" width="750" height="1000" loading="lazy" alt="PC parts laid out on a table before the second build."></span><span class="cap"><b>Second PC build, parts</b><span>May 2023</span></span></a>
+        <a href="creative.html#c-planter" data-reveal style="--i: 5"><span class="ph"><img src="img/creative/box-raw.jpg" width="750" height="1000" loading="lazy" alt="The planter box before painting, on a cutting mat next to a steel square."></span><span class="cap"><b>Planter, before paint</b><span>May 2022</span></span></a>
+      </div>
+      <div class="wrap rail-foot">
+        <span class="rail-track" aria-hidden="true"><span class="rail-thumb"></span></span>
+        <a class="line-link" href="creative.html">All creative work</a>
+      </div>
+    </section>
+
+    <section class="field expand" aria-labelledby="close-h">
+      <div class="wrap close">
+        <h2 id="close-h" data-split>Reach me by email or LinkedIn</h2>
+        <p class="addr">azorzolan1@babson.edu / albert@mendrapp.com</p>
+        <div class="actions" data-reveal>
           <a class="btn" href="mailto:azorzolan1@babson.edu">Email</a>
           <a class="btn" href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a>
           <a class="btn" href="https://github.com/albertzorzolan">GitHub</a>
         </div>
       </div>
-
-      <figure class="map-card">
-        <svg class="map" id="map" role="group" aria-label="Map of how my projects and experience connect"></svg>
-        <figcaption>
-          <span>How my work connects. Hover a dot, click to open it.</span>
-          <span class="legend"><span style="--c: var(--projects)"><i></i>Projects</span><span style="--c: var(--experience)"><i></i>Experience</span><span style="--c: var(--creative)"><i></i>Creative</span></span>
-        </figcaption>
-      </figure>
-    </div>
+    </section>
   </main>
 
   <footer class="foot">
     <div class="wrap">
-      <p>© 2026 Albert Zorzolan</p>
+      <p class="mark">Albert Zorzolan</p>
+      <ul aria-label="Pages">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="creative.html">Creative</a></li>
+      </ul>
+      <ul aria-label="Contact">
+        <li><a href="mailto:azorzolan1@babson.edu">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a></li>
+        <li><a href="https://github.com/albertzorzolan">GitHub</a></li>
+      </ul>
+      <p class="legal">© 2026 Albert Zorzolan</p>
     </div>
   </footer>
-  <script src="map.js?v=net1"></script>
+  <script src="site.js?v=lab7"></script>
+  <script src="map.js?v=lab7"></script>
 </body>
 </html>

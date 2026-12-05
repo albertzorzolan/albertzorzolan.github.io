@@ -4,26 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Creative work · Albert Zorzolan</title>
-  <meta name="description" content="Things Albert Zorzolan made in high school: a banknote print, a wooden planter and two PC builds.">
-  <meta name="theme-color" content="#0f1b2d">
+  <meta name="description" content="Software and hardware Albert Zorzolan has built: apps and hackathon projects, a banknote print, a planter and two PC builds.">
+  <meta name="theme-color" content="#f3f8f8">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Creative work · Albert Zorzolan">
-  <meta property="og:description" content="Things Albert Zorzolan made in high school: a banknote print, a wooden planter and two PC builds.">
+  <meta property="og:description" content="Software and hardware Albert Zorzolan has built: apps and hackathon projects, a banknote print, a planter and two PC builds.">
   <meta property="og:url" content="https://albertzorzolan.github.io/creative.html">
   <meta property="og:image" content="https://albertzorzolan.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Albert Zorzolan, Babson '30, Boston">
+  <meta property="og:image:alt" content="Albert Zorzolan, Babson ’30, Boston">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://albertzorzolan.github.io/creative.html">
-  <link rel="icon" href="favicon.svg?v=az2" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=az3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css?v=net2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Rethink+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css?v=lab7">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
   <header class="bar">
     <div class="wrap">
       <a class="name" href="index.html">Albert Zorzolan</a>
@@ -35,74 +37,87 @@
     </div>
   </header>
 
-  <main id="main">
+    <main id="main">
     <div class="wrap page-head">
-      <h1>Creative work</h1>
-      <p>Software I've built and things I made in high school</p>
+      <h1 data-split>Creative work</h1>
+      <p data-reveal style="--i: 2">Software and hardware I’ve built</p>
     </div>
-    <div class="wrap page-body">
+    <div class="wrap">
       <section class="sub" id="software" aria-labelledby="software-h">
-        <h2 class="sub-h" id="software-h">Software</h2>
+        <h2 class="sub-h" id="software-h" data-split>Software</h2>
         <div class="soft-grid">
-          <a class="soft" href="projects.html#p-mendr">
-            <span class="shot"><img src="img/mendr.png" width="800" height="285" loading="lazy" alt=""></span>
+          <a class="soft" href="projects.html#p-mendr" data-reveal>
+            <span class="shot" data-clip><img src="img/mendr.png" width="800" height="285" fetchpriority="high" alt=""></span>
             <span class="soft-body">
-              <span class="kicker">iOS app · Live on the App Store</span>
+              <span class="sm">Live on the App Store</span>
               <h3>Mendr</h3>
               <span class="soft-text">Mendr: Better Mornings is an iPhone app for sleep and energy.</span>
             </span>
           </a>
-          <a class="soft" href="projects.html#p-kinwise">
-            <span class="shot"><img src="img/kinwise.png" width="800" height="475" loading="lazy" alt=""></span>
+          <a class="soft" href="projects.html#p-kinwise" data-reveal style="--i: 1">
+            <span class="shot" data-clip><img src="img/kinwise.png" width="800" height="475" loading="lazy" alt=""></span>
             <span class="soft-body">
-              <span class="kicker">Top 100 of 486 · UnivaBio 2026</span>
+              <span class="sm">Top 100 of 486, UnivaBio 2026</span>
               <h3>Kinwise</h3>
               <span class="soft-text">A browser app for families caring for an older parent on many medicines.</span>
             </span>
           </a>
-          <a class="soft" href="projects.html#p-trialcave">
-            <span class="shot"><img src="img/trialcave.jpg" width="800" height="475" loading="lazy" alt=""></span>
+          <a class="soft" href="projects.html#p-trialcave" data-reveal style="--i: 2">
+            <span class="shot" data-clip><img src="img/trialcave.jpg" width="800" height="475" loading="lazy" alt=""></span>
             <span class="soft-body">
-              <span class="kicker">Hackachusetts 2026 · Healthcare track</span>
+              <span class="sm">Hackachusetts 2026, Healthcare track</span>
               <h3>TrialCave</h3>
               <span class="soft-text">TrialCave matches patients to clinical trials using their own health records, and lets them get paid for donating data without it ever being sold.</span>
             </span>
           </a>
-          <a class="soft" href="projects.html#p-eeg">
-            <span class="shot text">Decoding imagined movement from an 8-channel EEG headset</span>
+          <a class="soft soft-text-only" href="projects.html#p-lookout" data-reveal>
             <span class="soft-body">
-              <span class="kicker">Kaggle · In progress</span>
+              <span class="sm">BostonHacks 2026</span>
+              <h3>Lookout</h3>
+              <span class="soft-text">A phone game for MBTA riders. Other riders get a photo and a timer, and have to find the real thing.</span>
+            </span>
+          </a>
+          <a class="soft soft-text-only" href="projects.html#p-eeg" data-reveal style="--i: 1">
+            <span class="soft-body">
+              <span class="sm">Kaggle, in progress</span>
               <h3>Motor-imagery EEG decoding</h3>
               <span class="soft-text">An entry in a Kaggle competition on decoding imagined movement from a low-cost 8-channel EEG headset, aimed at rehabilitation.</span>
+            </span>
+          </a>
+          <a class="soft soft-text-only" href="projects.html#p-notes" data-reveal style="--i: 2">
+            <span class="soft-body">
+              <span class="sm">CS50x final project</span>
+              <h3>Notes Search</h3>
+              <span class="soft-text">A web app that searches my class notes by meaning instead of by exact words.</span>
             </span>
           </a>
         </div>
       </section>
       <section class="sub" id="making" aria-labelledby="making-h">
-        <h2 class="sub-h" id="making-h">High school projects</h2>
+        <h2 class="sub-h" id="making-h" data-split>Physical projects</h2>
         <div class="gallery">
-          <article class="piece" id="c-print">
+          <article class="piece" id="c-print" data-reveal>
             <div class="pics"><img src="img/creative/print.jpg" width="750" height="1000" loading="lazy" alt="Large white sheet covered in green prints of Romanian 1-leu and 100-lei banknotes, crossed corner to corner by a wavy black line."></div>
             <h3>Banknote print</h3>
             <p class="when">March 2024</p>
             <p>Abstract visual arts projects representing the inequality of income in Romania. The divide is evident in the contrasting scales of the printed banknotes, as well as the 1 RON bills compared with the 100 RON bills.</p>
           </article>
-          <article class="piece" id="c-planter">
+          <article class="piece" id="c-planter" data-reveal>
             <div class="pics">
               <img src="img/creative/box-raw.jpg" width="750" height="1000" loading="lazy" alt="Plain wooden box, screwed together, sitting on a green cutting mat next to a steel square and ruler.">
               <img src="img/creative/box-painted.jpg" width="750" height="1000" loading="lazy" alt="The same box painted in blue and white vertical stripes.">
             </div>
             <h3>Wooden Planter Pot</h3>
-            <p class="when">May – June 2022</p>
+            <p class="when">May to June 2022</p>
             <p>As a small project in 9th grade, I built a wooden planter pot. This was an introduction to woodworking for me, involving hand saws, fret saws, belt sanders, and other basic tools.</p>
           </article>
-          <article class="piece" id="c-pc1">
+          <article class="piece" id="c-pc1" data-reveal>
             <div class="pics"><img src="img/creative/pc-build.jpg" width="750" height="1000" loading="lazy" alt="Hands fitting an Inno3D GeForce RTX graphics card into an open PC case next to a be quiet! tower cooler."></div>
             <h3>First PC build</h3>
             <p class="when">April 2023</p>
             <p>PC build with an AMD Ryzen 9 5900X and GeForce RTX 4070ti graphics card.</p>
           </article>
-          <article class="piece" id="c-pc2">
+          <article class="piece" id="c-pc2" data-reveal>
             <div class="pics">
               <img src="img/creative/pc2-parts.jpg" width="750" height="1000" loading="lazy" alt="PC parts laid out on a table before the build: motherboard, graphics card, Noctua fans and boxed components, with the empty case behind them.">
               <img src="img/creative/pc2-done.jpg" width="750" height="1000" loading="lazy" alt="The finished PC behind a glass side panel, with a Noctua tower cooler above a GeForce RTX graphics card.">
@@ -116,15 +131,23 @@
     </div>
   </main>
 
+
   <footer class="foot">
     <div class="wrap">
-      <p>© 2026 Albert Zorzolan</p>
-      <div class="actions">
-        <a class="btn" href="mailto:azorzolan1@babson.edu">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a>
-        <a class="btn" href="https://github.com/albertzorzolan">GitHub</a>
-      </div>
+      <p class="mark">Albert Zorzolan</p>
+      <ul aria-label="Pages">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="creative.html">Creative</a></li>
+      </ul>
+      <ul aria-label="Contact">
+        <li><a href="mailto:azorzolan1@babson.edu">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/albert-zorzolan/">LinkedIn</a></li>
+        <li><a href="https://github.com/albertzorzolan">GitHub</a></li>
+      </ul>
+      <p class="legal">© 2026 Albert Zorzolan</p>
     </div>
   </footer>
+  <script src="site.js?v=lab7"></script>
 </body>
 </html>
